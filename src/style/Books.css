@@ -1,73 +1,128 @@
-.storiesContainer {
-    margin-top: 60px;
+.booksContainer {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  /* background: #0055ff; */
+background: #f8f9fb;
+  padding: 40px 20px;
+  width: 100%;
+  margin: auto;
+  justify-content: center;
 }
+
+/* HERO SECTION */
 .bookHomeContents {
-    margin: auto;
-    justify-content: center;
-    width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
 }
 
-.newReleaseImg{
-    position: absolute;
-    width: 550px;
-    height: 400px;
-    top:100px;
-    display: flex;
- }
- 
-  .newBookRealse {
-    margin: auto;
-    justify-content: center;
-    width: 100%;
-    height: 800px;
-    position: absolute;
-    top:100px;
-    margin-left: 700px;
-  }
- .bookHome h2{
-    position: absolute;
-    top: 100px;
-    left: 500px;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 30px;
- }
+.bookHome {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 80px;
+  width: 70%;
+  height: auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  justify-content: center;
+}
 
- .bookHome h3{
-    position: absolute;
-    top:150px;
-    left: 500px;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 30px;
- }
+.homeImg {
+  width: 520px;
+  border-radius: 12px;
+  object-fit: cover;
+}
 
- .bookHome h4{
-    position: absolute;
-    top: 300px;
-    left: 500px;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 30px;
-    background-color: white;
-    padding: 10px;
-    border-radius: 10px;
-    color: black;
- }
+/* TEXT CONTENT */
+.newBookRelease {
+  max-width: 500px;
+}
 
- .bookHome h4:hover{
-    background-color: lightblue;
-    color: white;
- }
+.newBookRelease h2 {
+  color: #ff5a5f;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
 
- .bookHome p{
-    position: absolute;
-    top: 200px;
-    left: 500px;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 20px;
-    margin-right: 700px;
- }
+.newBookRelease h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
 
-.booksContainer h1{
+.newBookRelease p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* BUTTON LINK */
+.newBookRelease a {
+  text-decoration: none;
+}
+
+.newBookRelease h4 {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.newBookRelease h4:hover {
+  background: #ff5a5f;
+}
+
+/* SECTION TITLE */
+.booksContainer h1 {
+  text-align: center;
+  font-size: 32px;
+  margin: 40px 0 20px;
+}
+
+/* BOOK COVERS */
+.booksCoversContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.booksCoversConent {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.bookCoverImg {
+  width: 180px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.bookCoverImg:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .bookHome {
+    flex-direction: column;
     text-align: center;
-    font-size: 50px;
-    font-family: 'Times New Roman', Times, serif;
- }
+  }
+
+  .homeImg {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .newBookRelease {
+    max-width: 100%;
+  }
+}

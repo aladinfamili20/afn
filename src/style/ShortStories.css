@@ -1,0 +1,22 @@
+.SScontainer{
+    margin-top: 50px;
+}
+
+.SScontent{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f5f5;
+ }
+
+ .SSitem .SSimg{
+    width: 325px;
+    height: 450px;
+    border-radius: 8px;
+ }
+ 
+ .storiesGridSection1 {
+    margin-top: 20px;
+ }

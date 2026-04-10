@@ -1,0 +1,25 @@
+.papersGridSection1 {
+    margin-top: 50px;
+}
+
+.buttonCont {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    background-color: rgb(255, 0, 0);
+    padding: 10px;
+    border-radius: 10px;
+}
+ 
+.buttonCont h2{
+    font-size: 17px;
+    color: #ffffff;
+}
+
+.buttonCont:hover{
+    cursor: pointer;
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 10px;
+}
