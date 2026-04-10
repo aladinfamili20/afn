@@ -1,0 +1,111 @@
+.storyContainer {
+    width: 80%;
+    margin: auto;
+    justify-content: center;
+    margin-top: 60px;
+ }
+ 
+ .storyProfileInfo{
+    display: flex;
+     gap: 10px;
+    margin-top: 20px;
+
+ }
+
+ .storyProfileInfo h2{
+    color: #3a3a3a;
+ }
+ .storyProfileInfo p {
+    margin: 0;
+  }
+
+  .storyIneteractions {
+    display: flex;
+    justify-content: space-between;
+  }
+
+
+  .likes {
+    background-color: teal;
+    padding: 10px;
+    border-radius: 30px;
+    margin-left: 40px;
+    display: flex;
+    justify-content: space-between;
+    
+  }
+  .tumbsupCont, .tumbsdownCont {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+  }
+  
+  .tumbsupCont h2, .tumbsdownCont h2{
+    margin-left: 10px;
+    color: #fff;
+  }
+  .tumbsdown, .tumbsup{
+    font-size: 25px;
+  }
+  .tumbsup:hover{
+    cursor: pointer;
+    color: white;
+  }
+  
+  .tumbsdown:hover{
+    cursor: pointer;
+    color: red;
+  }
+  
+  .line {
+    width: 100%;
+    height: 1px solid black;
+  }
+
+  .commentContainer {
+    margin-top: 50px;
+  }
+  .commentContainer textarea {
+    /* border: none; */
+    width: 400px;
+    border-top: 1px;
+    border-left: 1px;
+    border-right: 1px;
+  }
+  .commentsInputs {
+    display: flex;
+    gap: 10px;
+  }
+
+  .commentsInputs h2{
+    background-color: teal;
+    padding: 10px;
+    border-radius: 50px;
+    color: white;
+    font-size: 20px;
+  }
+
+  .commentsInputs h2:hover{
+    cursor: pointer;
+    background-color: blue;
+    transform: scale(0.1s);
+  }
+
+  .userComments {
+    margin-top: 30px;
+    background-color: #3a3a3a28;
+    border-radius: 30px;
+    padding: 10px;
+    height: auto;
+  }
+
+  .comments {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+  }
+
+  .comments h2{
+    font-size: 20px;
+  }
+ 
